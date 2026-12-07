@@ -1,67 +1,56 @@
-# Dennis Reyes | Data Analytics & Business Intelligence
+# Dennis Reyes | Power BI & Business Intelligence Portfolio
 
-**Data Analytics & Business Intelligence Specialist**  
-**Operations Analytics | KPI Reporting | Dashboard Development | Business Insights**
+**Business Intelligence Analyst | Power BI Dashboard Developer | AI-Assisted Analytics**
 
-I transform operational and business data into structured dashboards, KPI reporting, analytical models, and actionable insights that help managers understand performance and make better decisions.
+I transform operational and business data into structured dashboards, KPI reporting, analytical models, and actionable insights that help teams understand performance and make better decisions.
 
-With 12+ years of experience across telecommunications, operations, project support, and performance reporting, I bring both technical analytics skills and real-world operational context to every project.
+With 12+ years of experience across telecommunications, operations, project support, and performance reporting, I bring real-world operational context to every BI project.
 
-My portfolio now covers multiple analytics and BI platforms, including **Power BI and Looker Studio**, supported by Excel, SQL, PostgreSQL, Python, Power Query, DAX, and reporting automation.
-
-**Core tools:** Power BI · Looker Studio · Excel · SQL · PostgreSQL · Python · Power Query · DAX
+**Portfolio focus:** Power BI · DAX · Power Query · SQL · Excel · PostgreSQL · Generative AI · AI-Assisted Analytics
 
 ---
 
-## Featured Work
+## Featured Project
 
-### ⭐ 01. Enterprise IT Service Management & NOC Operations Dashboard
+### ⭐ Enterprise Helpdesk & Telecom NOC Operations
 
-**Looker Studio · SQL/Data Analysis · Excel/CSV · KPI Reporting · SLA Analysis · NOC Operations**
+**Power BI · Interactive HTML Dashboard · DAX · Power Query · Operations Analytics · AI-Assisted Insights**
 
-An interactive enterprise ticket operations dashboard designed around management questions: **What's happening? Where is the workload? Are we meeting our commitments? Who needs attention?**
+A consolidated service-operations portfolio project combining an interactive helpdesk dashboard with a Power BI telecom NOC performance case study.
 
-The four-page dashboard covers Executive Overview, Ticket Operations, SLA & Aging, and Customer / Branch analysis. It includes KPI cards, ticket trends, workload analysis, SLA compliance, aging, root-cause review, customer/branch performance, filters, and executive attention items.
+The interactive demonstration uses 1,800 synthetic ticket records covering January 2025 through November 2026. It includes executive KPIs, monthly/weekly/daily trends, priority and issue-area analysis, SLA performance, support-team workload, rule-generated AI insights, and a searchable ticket-detail page.
 
-**Live Dashboard:** [View Interactive Looker Studio Dashboard →](https://datastudio.google.com/reporting/5396b9c3-0ae7-40f8-bbde-88f277bfa075)
+The accompanying Power BI NOC project covers the operational KPI framework for MTTR, uptime/availability, SLA performance, incident analysis, and root-cause analysis (RCA).
 
-[View Project →](./Project-07-Enterprise-Ticket-Operations/README.md)
+- **[Open the Interactive Dashboard →](./Project-03-Telecom-NOC/interactive-dashboard.html)**
+- **[View the Combined Case Study →](./Project-03-Telecom-NOC/README.md)**
+- **[Explore the Power BI Project Files →](./Project-03-Telecom-NOC/powerbi/Project-03-Telecom-NOC.pbip)**
 
----
-
-### 02. Operations Performance Analytics
-
-**Power BI · Power Query · DAX · Excel · PostgreSQL**
-
-An operational performance analytics solution focused on KPI visibility, incident analysis, MTTR, uptime, SLA performance, RCA, recurring issues, and project/team performance.
-
-[View Project →](./Project-03-Telecom-NOC/README.md)
+> The HTML dashboard is an interactive portfolio prototype designed to demonstrate the reporting experience. Its ticket records are synthetic. The telecom NOC case study and Power BI project assets are maintained separately within the same project folder; the HTML demo does not claim to calculate live network uptime.
 
 ---
 
-### 03. Executive Business Performance
+## Other Power BI Projects
 
-**Power BI · DAX · Excel**
+### 02. Executive Sales Analytics
 
-An executive dashboard designed to analyze revenue, cost, profitability, variance, KPI achievement, trends, and business performance.
+Executive reporting for revenue, cost, profitability, variance, KPI achievement, and business performance trends.
 
 [View Project →](./Project-01-Executive-Sales/README.md)
 
----
+### 03. Customer Analytics
+
+Customer-focused analysis using Power BI and data modeling to identify customer behavior, trends, and performance patterns.
+
+[View Project →](./Project-02-Customer-Analytics/README.md)
 
 ### 04. Inventory Analytics
-
-**Power BI · Power Query · Excel**
 
 An inventory and consumption dashboard focused on stock levels, material consumption, inventory value, trends, and project/category performance.
 
 [View Project →](./Project-04-Inventory/README.md)
 
----
-
 ### 05. HR Workforce Analytics
-
-**Power BI · DAX · Excel**
 
 A workforce analytics dashboard covering headcount, hiring, attrition, tenure, departments, positions, and workforce trends.
 
@@ -69,43 +58,22 @@ A workforce analytics dashboard covering headcount, hiring, attrition, tenure, d
 
 ---
 
-## Additional Analytics Work
+## BI & AI Services
 
-### Customer Analytics
+### Power BI Dashboard Development
+Executive, operational, KPI, SLA, customer, inventory, workforce, and performance dashboards built around clear business questions.
 
-Customer-focused analysis using Power BI and data modeling to identify customer behavior, trends, and performance patterns.
+### Data Modeling & DAX
+Semantic models, measures, relationships, time intelligence, and reusable calculations.
 
-[View Project →](./Project-02-Customer-Analytics/README.md)
+### Data Preparation
+Power Query, Excel, SQL, data cleaning, transformation, and validation.
 
-### Operations Automation
+### AI-Assisted Analytics
+Generative AI for research, analytical problem-solving, insight drafting, documentation, and improving BI development workflows.
 
-A Python-based bulk distance calculator that automates route-distance and travel-time calculations from Excel site data.
-
-[View Project →](./Project-06-Bulk-Distance-Calculator/README.md)
-
----
-
-## Analytics & BI Capabilities
-
-### Dashboard Development
-
-Executive, operational, KPI, SLA, customer, branch, workforce, inventory, and performance dashboards built around clear business questions.
-
-### Business Intelligence
-
-Power BI and Looker Studio reporting, interactive filters, KPI frameworks, trend analysis, data visualization, and management-ready reporting.
-
-### Operations & KPI Analytics
-
+### KPI & Operations Analytics
 MTTR, uptime, SLA, productivity, incident, inventory, project performance, aging, RCA, and recurring-issue analysis.
-
-### Data Preparation & Modeling
-
-Excel, Power Query, SQL, PostgreSQL, data cleaning, transformation, structured datasets, and analytical data models.
-
-### Reporting Automation
-
-Python, Excel automation, APIs, SharePoint, and Power Automate for reducing repetitive reporting and data-processing tasks.
 
 ---
 
@@ -113,11 +81,11 @@ Python, Excel automation, APIs, SharePoint, and Power Automate for reducing repe
 
 | Category | Skills |
 |---|---|
-| **Business Intelligence** | Power BI, Looker Studio, Dashboard Design, Business Reporting, KPI Development |
+| **Business Intelligence** | Power BI, Dashboard Design, Business Reporting, KPI Development |
 | **Data Preparation** | Excel, Power Query, Data Cleaning, Data Transformation |
 | **Analytics** | DAX, SQL, KPI Analysis, Trend Analysis, SLA Analysis, RCA, Business Insights |
 | **Data & Databases** | PostgreSQL, SQL Server, Supabase |
-| **Automation** | Python, Excel Automation, API Integration, SharePoint, Power Automate |
+| **AI** | Generative AI, AI-Assisted Analysis, Prompt Design, AI Workflow Integration |
 | **Operations Analytics** | NOC Reporting, MTTR, Uptime, SLA, Incident Management, Performance Reporting |
 
 ---
@@ -125,18 +93,18 @@ Python, Excel automation, APIs, SharePoint, and Power Automate for reducing repe
 ## What I Bring
 
 - **Real-world operations experience** — practical understanding of operational KPIs, incidents, performance, and reporting workflows.
-- **Multi-platform BI capability** — experience developing dashboards with Power BI and Looker Studio rather than relying on a single visualization platform.
-- **Business-focused analytics** — dashboards designed around decisions and business questions, not just visual presentation.
-- **Reporting automation mindset** — focused on reducing repetitive manual reporting and creating structured, refreshable workflows.
-- **Cross-functional perspective** — experience working with operations, project management, procurement, logistics, NOC, and reporting stakeholders.
+- **Power BI delivery** — dashboards designed around business questions, KPI definitions, and management decisions.
+- **AI-enabled productivity** — daily use of generative AI to support research, analysis, documentation, and BI development.
+- **Business-focused analytics** — connecting KPIs, operational drivers, and actions rather than simply displaying charts.
+- **Cross-functional perspective** — experience supporting operations, project management, procurement, logistics, NOC, and reporting stakeholders.
 
 ---
 
 ## About Me
 
-I'm a Data Analytics and Business Intelligence professional with 12+ years of experience across telecommunications, operations, project support, and performance reporting.
+I'm a Business Intelligence and Data Analytics professional with 12+ years of experience across telecommunications, operations, project support, and performance reporting.
 
-I combine real-world operations experience with Power BI, Looker Studio, Excel, SQL, Power Query, DAX, Python, and data analytics to transform raw and fragmented data into clear, management-ready reporting.
+I combine operational experience with Power BI, Excel, SQL, Power Query, DAX, and generative AI to transform raw and fragmented data into clear, management-ready reporting.
 
 My experience includes KPI reporting, MTTR, uptime, SLA performance, incident analysis, inventory, project performance, cost analysis, workforce analytics, and operational reporting.
 
@@ -151,4 +119,4 @@ I focus on more than building dashboards. I aim to understand the business quest
 
 ---
 
-*Portfolio focused on practical data analytics, business intelligence, KPI reporting, operations analytics, and data-driven decision support.*
+*Portfolio focused on Power BI, AI-assisted analytics, KPI reporting, operations analytics, and data-driven decision support.*
